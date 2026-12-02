@@ -9,7 +9,7 @@ import { useAppSelector, useAppDispatch } from '../../Store/hooks';
 import { useNavigate } from 'react-router-dom';
 import { Logout } from '../../Store/Authslice';
 import { useEffect } from 'react';
-import cartIcon from '../images/cartIcon.png'
+import cartIcon from '../images/cartIcon.png';
 
 export default function Navbar() {
   const [ismobile, setIsmobile] = useState<boolean>(false);
@@ -135,11 +135,10 @@ export default function Navbar() {
                   <CiUser className="xl:w-6 xl:h-6 w-4 h-4 " />
                 </Link>
               </div>
-              <p className='font-bold'>$0.00</p>
+              <p className="font-bold">$0.00</p>
               <div className="bg-[#FFF1EE]  rounded-full  xl:w-12 xl:h-12 w-8 h-8 flex justify-center items-center">
                 <Link to="/cartpage">
-                <img src={cartIcon} alt='cartIcon'></img>
-
+                  <img src={cartIcon} alt="cartIcon"></img>
                 </Link>
               </div>
             </div>

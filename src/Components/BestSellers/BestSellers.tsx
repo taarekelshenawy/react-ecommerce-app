@@ -24,15 +24,16 @@ export default function BestSellers() {
           <p className="font-bold text-xl">Best Sellers</p>
           <p className="text-[#9B9BB4]">Do not miss the current offers until the end of month.</p>
         </div>
-        <div className=" text-[var(#9B9BB4)] w-[112.3px] h-[34px] flex justify-between items-center border-1 border-gray-400 rounded-full p-2  hover:bg-green-900 hover:text-amber-50">
-          <button
-            onClick={() => setView(!view)}
-            className="cursor-pointer max-sm:text-[12px] font-bold"
-          >
-            {view ? 'hide' : 'view All'}
-          </button>
-          <img src={arrowright} alt="arrow-right" className="w-[15px] h-[15px] "></img>
-        </div>
+
+        <button
+          onClick={() => setView(!view)}
+          className=" text-[12px] border cursor-pointer rounded-full  w-28 h-[34px]   text-gray-400 flex justify-center"
+        >
+          <div className="flex items-center gap-3">
+            {view ? 'hide' : 'View All'}
+            <img src={arrowright} alt="arrow-right" className="w-[15px] h-[7.5px] "></img>
+          </div>
+        </button>
       </div>
 
       <div>
