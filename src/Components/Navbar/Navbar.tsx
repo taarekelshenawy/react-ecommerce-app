@@ -100,8 +100,8 @@ export default function Navbar() {
 
               <div>
                 {token ? (
-                  <div className="border w-24 h-7  flex justify-center items-center rounded-2xl">
-                    <button className=" text-md font-bold cursor-pointer" onClick={() => logout()}>
+                  <div className="border bg-red-600 text-white h-10 w-32 hover:scale-105 text-lg flex justify-center items-center rounded-full">
+                    <button className="  text-md font-bold cursor-pointer" onClick={() => logout()}>
                       Log out
                     </button>
                   </div>
