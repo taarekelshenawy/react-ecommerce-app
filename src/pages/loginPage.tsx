@@ -6,10 +6,12 @@ import { toast } from 'react-toastify';
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
 import AuthHeader from '../../shared/AuthHeader';
+import { useState } from 'react';
 
 const MyForm = () => {
   const dispatch = useAppDispatch();
   const navigate = useNavigate();
+  const [loading,setLoading]=useState(false);
   const validationSchema = Yup.object().shape({
     email: Yup.string().email('Invalid email format').required('Email is required'),
     password: Yup.string()
@@ -24,12 +26,16 @@ const MyForm = () => {
     },
     validationSchema: validationSchema,
     onSubmit: async (values) => {
+      setLoading(true)
       const result = await dispatch(Login(values));
       if (Login.fulfilled.match(result)) {
-        toast.success(' Registered successfully!');
+        toast.success(' Login successfully!');
+        setLoading(false)
         navigate('/Home');
       } else {
+        setLoading(false)
         toast.error(`Registration failed: ${result.payload}`);
+        
       }
       console.log('Form submitted:', values);
     },
@@ -96,9 +102,10 @@ const MyForm = () => {
 
           <button
             type="submit"
+            disabled={loading}
             className="bg-green-600 mt-6 hover:bg-green-700 cursor-pointer text-white font-semibold py-2 px-4 rounded"
           >
-            Submit
+           {loading ? 'loading ...' : "Submit"} 
           </button>
         </form>
 
