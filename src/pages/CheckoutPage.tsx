@@ -86,7 +86,7 @@ const CheckOut = () => {
             </div>
           </div>
 
-          <div className="flex justify-center">
+          <div className="flex justify-center mb-5">
             <button
               type="submit"
               disabled={!(formik.isValid && formik.dirty)}

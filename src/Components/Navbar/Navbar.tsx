@@ -2,7 +2,6 @@ import iconnav from '../images/iconnav.png';
 import baketimg from '../images/basketimg.png';
 import { CiSearch } from 'react-icons/ci';
 import { CiUser } from 'react-icons/ci';
-import { FaShoppingCart } from 'react-icons/fa';
 import { MdMenu } from 'react-icons/md';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -10,6 +9,7 @@ import { useAppSelector, useAppDispatch } from '../../Store/hooks';
 import { useNavigate } from 'react-router-dom';
 import { Logout } from '../../Store/Authslice';
 import { useEffect } from 'react';
+import cartIcon from '../images/cartIcon.png'
 
 export default function Navbar() {
   const [ismobile, setIsmobile] = useState<boolean>(false);
@@ -100,8 +100,8 @@ export default function Navbar() {
 
               <div>
                 {token ? (
-                  <div className="border bg-red-600 text-white h-10 w-32 hover:scale-105 text-lg flex justify-center items-center rounded-full">
-                    <button className="  text-md font-bold cursor-pointer" onClick={() => logout()}>
+                  <div className="border bg-red-600 text-white h-10 w-32 hover:scale-105 text-[16px] flex justify-center items-center rounded-full">
+                    <button className=" font-bold cursor-pointer" onClick={() => logout()}>
                       Log out
                     </button>
                   </div>
@@ -135,10 +135,11 @@ export default function Navbar() {
                   <CiUser className="xl:w-6 xl:h-6 w-4 h-4 " />
                 </Link>
               </div>
-              <p>$0.00</p>
-              <div className="bg-[#FFF1EE] border-[#E2E4EC] border rounded-full  xl:w-12 xl:h-12 w-8 h-8 flex justify-center items-center">
+              <p className='font-bold'>$0.00</p>
+              <div className="bg-[#FFF1EE]  rounded-full  xl:w-12 xl:h-12 w-8 h-8 flex justify-center items-center">
                 <Link to="/cartpage">
-                  <FaShoppingCart className="xl:w-6 xl:h-6 w-4 h-4" />
+                <img src={cartIcon} alt='cartIcon'></img>
+
                 </Link>
               </div>
             </div>
