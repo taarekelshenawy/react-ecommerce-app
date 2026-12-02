@@ -1,207 +1,207 @@
-import { CiDiscount1 } from "react-icons/ci";
-import { LuMilk } from "react-icons/lu";
-import { MdOutlineNoTransfer, MdOutlinePriceChange } from "react-icons/md";
+import { CiDiscount1 } from 'react-icons/ci';
+import { LuMilk } from 'react-icons/lu';
+import { MdOutlineNoTransfer, MdOutlinePriceChange } from 'react-icons/md';
 
 export const advantages = [
   {
     id: 1,
-    title: "Everyday fresh products",
+    title: 'Everyday fresh products',
     icon: LuMilk,
   },
   {
     id: 2,
-    title: "Free delivery for order over $70",
+    title: 'Free delivery for order over $70',
     icon: MdOutlineNoTransfer,
   },
   {
     id: 3,
-    title: "Daily Mega Discounts",
+    title: 'Daily Mega Discounts',
     icon: CiDiscount1,
   },
   {
     id: 4,
-    title: "Best price on the market",
+    title: 'Best price on the market',
     icon: MdOutlinePriceChange,
   },
 ];
 export const Fruit_Vegetables = [
   {
     id: 1,
-    title: "Fresh Vegetables",
+    title: 'Fresh Vegetables',
   },
   {
     id: 2,
-    title: "Herbs & Seasonings",
+    title: 'Herbs & Seasonings',
   },
   {
     id: 3,
-    title: "Fresh Fruits",
+    title: 'Fresh Fruits',
   },
   {
     id: 4,
-    title: "Cuts & Sprouts",
+    title: 'Cuts & Sprouts',
   },
   {
     id: 5,
-    title: "Exotic Fruits & Veggies",
+    title: 'Exotic Fruits & Veggies',
   },
   {
     id: 6,
-    title: "Packaged Produce",
+    title: 'Packaged Produce',
   },
   {
     id: 7,
-    title: "Party Trays",
+    title: 'Party Trays',
   },
 ];
 export const Breakfast_Dairy = [
   {
     id: 1,
-    title: "Milk & Flavoured Milk",
+    title: 'Milk & Flavoured Milk',
   },
   {
     id: 2,
-    title: "Butter and Margarine",
+    title: 'Butter and Margarine',
   },
   {
     id: 3,
-    title: "Cheese",
+    title: 'Cheese',
   },
   {
     id: 4,
-    title: "Cuts & Sprouts",
+    title: 'Cuts & Sprouts',
   },
   {
     id: 5,
-    title: "Eggs Substitutes",
+    title: 'Eggs Substitutes',
   },
   {
     id: 6,
-    title: "Honey",
+    title: 'Honey',
   },
   {
     id: 7,
-    title: "Marmalades",
+    title: 'Marmalades',
   },
   {
     id: 8,
-    title: "Sour Cream and Dips",
+    title: 'Sour Cream and Dips',
   },
   {
     id: 9,
-    title: "Yogurt",
+    title: 'Yogurt',
   },
 ];
 
 export const Meat_Seafood = [
   {
     id: 1,
-    title: "Breakfast Sausage",
+    title: 'Breakfast Sausage',
   },
   {
     id: 2,
-    title: "Dinner Sausage",
+    title: 'Dinner Sausage',
   },
   {
     id: 3,
-    title: "Beef",
+    title: 'Beef',
   },
   {
     id: 4,
-    title: "Chicken",
+    title: 'Chicken',
   },
   {
     id: 5,
-    title: "Sliced Deli Meat",
+    title: 'Sliced Deli Meat',
   },
   {
     id: 6,
-    title: "Shrimp",
+    title: 'Shrimp',
   },
   {
     id: 7,
-    title: "Wild Caught Fillets",
+    title: 'Wild Caught Fillets',
   },
   {
     id: 8,
-    title: "Crab and Shellfish",
+    title: 'Crab and Shellfish',
   },
   {
     id: 9,
-    title: "Farm Raised Fillets",
+    title: 'Farm Raised Fillets',
   },
 ];
 
 export const Beverages = [
   {
     id: 1,
-    title: "Water",
+    title: 'Water',
   },
   {
     id: 2,
-    title: "Sparkling Water",
+    title: 'Sparkling Water',
   },
   {
     id: 3,
-    title: "Soda & Pop",
+    title: 'Soda & Pop',
   },
   {
     id: 4,
-    title: "Coffee",
+    title: 'Coffee',
   },
   {
     id: 5,
-    title: "Milk & Plant-Based Milk",
+    title: 'Milk & Plant-Based Milk',
   },
   {
     id: 6,
-    title: "Tea & Kombucha",
+    title: 'Tea & Kombucha',
   },
   {
     id: 7,
-    title: "Drink Boxes & Pouches",
+    title: 'Drink Boxes & Pouches',
   },
   {
     id: 8,
-    title: "Craft Beer",
+    title: 'Craft Beer',
   },
   {
     id: 9,
-    title: "Wine",
+    title: 'Wine',
   },
 ];
 
 export const Breads_Bakery = [
   {
     id: 1,
-    title: "Milk & Flavoured Milk",
+    title: 'Milk & Flavoured Milk',
   },
   {
     id: 2,
-    title: "Butter and Margarine",
+    title: 'Butter and Margarine',
   },
   {
     id: 3,
-    title: "Cheese",
+    title: 'Cheese',
   },
   {
     id: 4,
-    title: "Eggs Substitutes",
+    title: 'Eggs Substitutes',
   },
   {
     id: 5,
-    title: "Honey",
+    title: 'Honey',
   },
   {
     id: 6,
-    title: "Marmalades",
+    title: 'Marmalades',
   },
   {
     id: 7,
-    title: "Sour Cream and Dips",
+    title: 'Sour Cream and Dips',
   },
   {
     id: 8,
-    title: "Yogurt",
+    title: 'Yogurt',
   },
 ];

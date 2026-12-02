@@ -1,9 +1,8 @@
-import bannerImage from "../images/Background.jpeg";
-import deliveryImage from "../images/banner-box2.jpg.png";
-import { Link } from "react-router-dom";
+import bannerImage from '../images/Background.jpeg';
+import deliveryImage from '../images/banner-box2.jpg.png';
+import { Link } from 'react-router-dom';
 
 const Slideshow = () => {
-
   return (
     <div className="font-[Inter] w-[80%] mx-auto mt-10 mb-10">
       {/* البانر الرئيسي */}
@@ -26,41 +25,31 @@ const Slideshow = () => {
             grocery store
           </h1>
 
-          <p className="text-sm font-inter text-gray-600">
-            Only this week. Don’t miss...
-          </p>
+          <p className="text-sm font-inter text-gray-600">Only this week. Don’t miss...</p>
 
           <p className="text-xl font-inter md:text-2xl ">
             from
             <span className="text-xl md:text-2xl font-[Dosis] font-bold text-red-600">
               $7.99
-            </span>{" "}
+            </span>{' '}
           </p>
 
-          
-      <button className="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full text-sm font-medium">
-           <Link to="/shop">Shop Now</Link>
-       </button>
-         
+          <button className="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full text-sm font-medium">
+            <Link to="/shop">Shop Now</Link>
+          </button>
         </div>
       </div>
 
       {/* السيكشن اللي تحته */}
       <div className="bg-pink-50 flex flex-col md:flex-row justify-between items-center mt-10 p-6 rounded-md gap-4 md:gap-0">
         <p className="text-center md:text-left text-green-600 font-semibold">
-          100% Secure delivery{" "}
-          <span className="text-gray-600">without contacting the courier</span>
+          100% Secure delivery <span className="text-gray-600">without contacting the courier</span>
         </p>
         <img src={deliveryImage} alt="delivery" className="h-20 md:h-24" />
-       
-       <button className="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full text-sm font-medium">
-           Shop Now
-       </button>
-          
-          
-      
-        
-        
+
+        <button className="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full text-sm font-medium">
+          Shop Now
+        </button>
       </div>
     </div>
   );

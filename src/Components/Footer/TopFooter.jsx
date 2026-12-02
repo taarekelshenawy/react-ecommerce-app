@@ -5,7 +5,7 @@ import {
   Breakfast_Dairy,
   Fruit_Vegetables,
   Meat_Seafood,
-} from "./Data";
+} from './Data';
 
 const TopFooter = () => {
   return (
@@ -14,10 +14,7 @@ const TopFooter = () => {
         <ul className="flex gap-10 flex-wrap md:flex-nowrap justify-center p-5">
           {advantages.map((advantage) => {
             return (
-              <li
-                key={advantage.id}
-                className="flex items-center gap-2 md:gap-5 "
-              >
+              <li key={advantage.id} className="flex items-center gap-2 md:gap-5 ">
                 {<advantage.icon />}
                 <p className="text">{advantage.title}</p>
               </li>

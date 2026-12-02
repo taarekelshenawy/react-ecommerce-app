@@ -1,4 +1,4 @@
-import { MdOutlineMail } from "react-icons/md";
+import { MdOutlineMail } from 'react-icons/md';
 
 const Newsletter = () => {
   return (
@@ -7,15 +7,10 @@ const Newsletter = () => {
         <div className="flex justify-evenly items-end">
           <div className="py-20">
             <div className="text">
+              <p className="text-gray-200 text-[16px]">$20 discount for your first order</p>
+              <h3 className="text-white text-[20px] font-bold">Join our newsletter and get...</h3>
               <p className="text-gray-200 text-[16px]">
-                $20 discount for your first order
-              </p>
-              <h3 className="text-white text-[20px] font-bold">
-                Join our newsletter and get...
-              </h3>
-              <p className="text-gray-200 text-[16px]">
-                Join our email subscription now to get updates on promotions and
-                coupons.
+                Join our email subscription now to get updates on promotions and coupons.
               </p>
             </div>
             <div className="Subscribe relative mt-10 ">

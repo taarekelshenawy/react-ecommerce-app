@@ -1,8 +1,8 @@
-import { useContext } from "react";
-import Newsletter from "../Newsletter/Newsletter";
-import BottomFooter from "./BottomFooter";
-import TopFooter from "./TopFooter";
-import { AuthContext } from "../Context/AuthContext";
+import { useContext } from 'react';
+import Newsletter from '../Newsletter/Newsletter';
+import BottomFooter from './BottomFooter';
+import TopFooter from './TopFooter';
+import { AuthContext } from '../Context/AuthContext';
 
 const Footer = () => {
   const { Token } = useContext(AuthContext);
@@ -18,7 +18,7 @@ const Footer = () => {
           <BottomFooter />
         </>
       ) : (
-        ""
+        ''
       )}
     </>
   );

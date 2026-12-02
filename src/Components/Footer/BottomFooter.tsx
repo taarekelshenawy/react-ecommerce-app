@@ -1,6 +1,6 @@
-import { BsTelephoneOutbound } from "react-icons/bs";
-import { CiFacebook, CiTwitter } from "react-icons/ci";
-import { FaInstagram } from "react-icons/fa";
+import { BsTelephoneOutbound } from 'react-icons/bs';
+import { CiFacebook, CiTwitter } from 'react-icons/ci';
+import { FaInstagram } from 'react-icons/fa';
 
 const BottomFooter = () => {
   return (
@@ -11,28 +11,18 @@ const BottomFooter = () => {
             <BsTelephoneOutbound />
           </div>
           <div>
-            <h3 className="text-[#202435] text-[20px] font-bold">
-              8 800 555-55
-            </h3>
+            <h3 className="text-[#202435] text-[20px] font-bold">8 800 555-55</h3>
             <p className="text-gray-500 text-[11px]">Working 8:00 - 22:00</p>
           </div>
         </div>
 
         <div className="flex py-10 items-center  flex-wrap gap-5 justify-center px-2">
           <div className="text">
-            <h5 className="text-[#202435] text-[20px] font-bold">
-              Download App on Mobile:
-            </h5>
-            <p className="text-gray-500 text-[11px]">
-              15% discount on your first purchase
-            </p>
+            <h5 className="text-[#202435] text-[20px] font-bold">Download App on Mobile:</h5>
+            <p className="text-gray-500 text-[11px]">15% discount on your first purchase</p>
           </div>
           <div className="img flex gap-5 justify-center">
-            <img
-              src="/GooglePlay.png"
-              alt=""
-              className="w-full max-w-[120px]"
-            />
+            <img src="/GooglePlay.png" alt="" className="w-full max-w-[120px]" />
             <img src="/AppStore.png" alt="" className="w-full max-w-[120px]" />
           </div>
           <div className="icon flex gap-5 justify-center">
