@@ -10,7 +10,7 @@ import WishList from './pages/WishlistPage';
 import Guard from './Components/Guard/Guard';
 import Home from './pages/HomePage';
 import About from './pages/AboutPage';
-import Blog from './pages/BlogPage';
+// import Blog from './pages/BlogPage';
 import ContactUs from './pages/ContactusPage';
 import CartPage from './pages/CartPage';
 import CheckOut from './pages/CheckoutPage';
@@ -27,7 +27,7 @@ function App() {
         { path: 'login', element: <Login /> },
         { path: 'register', element: <RegisterPage /> },
         { path: 'About', element: <About /> },
-        { path: 'Blog', element: <Blog /> },
+        // { path: 'Blog', element: <Blog /> },
         { path: 'Contact', element: <ContactUs /> },
         { path: 'cartpage', element: <CartPage /> },
         {

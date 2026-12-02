@@ -161,9 +161,9 @@ export default function Navbar() {
                     HOME
                   </li>
                   <li>SHOP</li>
-                  <li>
+                  {/* <li>
                     <Link to="/Blog">BLOG</Link>
-                  </li>
+                  </li> */}
                   <li>CHECKOUT</li>
                   <li>
                     <Link to="/Contact">CONTACT</Link>
@@ -179,9 +179,9 @@ export default function Navbar() {
                       SHOP
                     </Link>
                   </li>
-                  <li className="hover:text-[#35AFA0]">
+                  {/* <li className="hover:text-[#35AFA0]">
                     <Link to="/Blog">BLOG</Link>
-                  </li>
+                  </li> */}
                   <li className="hover:text-[#35AFA0]">
                     <Link to="/checkout">CHECKOUT</Link>
                   </li>
