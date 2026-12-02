@@ -5,6 +5,7 @@ import { Login } from '../Store/Authslice';
 import { toast } from 'react-toastify';
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
+import AuthHeader from '../../shared/AuthHeader';
 
 const MyForm = () => {
   const dispatch = useAppDispatch();
@@ -28,7 +29,7 @@ const MyForm = () => {
         toast.success(' Registered successfully!');
         navigate('/Home');
       } else {
-        toast.error(`❌ Registration failed: ${result.payload}`);
+        toast.error(`Registration failed: ${result.payload}`);
       }
       console.log('Form submitted:', values);
     },
@@ -37,32 +38,10 @@ const MyForm = () => {
   return (
     <>
       <div className="w-[80%] mx-auto my-14 ">
-        {/* button login and register */}
-        <div className="flex justify-between items-center">
-          <p className="font-bold text-sm border p-2 hover:bg-teal-400 hover:text-white border-gray-400 rounded-3xl">
-            <Link to="/about">About Us</Link>
-          </p>
-          <div className="flex items-center  sm:gap-7 text-sm gap-6 text-gray-600 ml-auto">
-            <Link
-              className="text-black-600 text-lg font-semibold transition-transform duration-300 hover:scale-110 hover:text-green-600"
-              to="/login"
-            >
-              Login
-            </Link>
-            <Link
-              className="text-black-600 text-lg font-semibold transition-transform duration-300 hover:scale-110 hover:text-green-600"
-              to="/register"
-            >
-              Register
-            </Link>
-          </div>
-        </div>
-        <div className="flex flex-col gap-2 text-center mt-9 mb-5 ">
-          <h1 className="text-3xl ">Welcome Back</h1>
-          <p className="text-gray-500 font-semibold">
-            Enter your email and password to access your account
-          </p>
-        </div>
+        <AuthHeader
+          title="Welcome Back"
+          description="Enter your email and password to access your account"
+        />
 
         <form onSubmit={formik.handleSubmit}>
           <div className="mb-5">
@@ -122,6 +101,15 @@ const MyForm = () => {
             Submit
           </button>
         </form>
+
+        <div className="mt-6">
+          <p>
+            Don't have an account?{' '}
+            <Link to="/register" className="text-blue-600 hover:underline">
+              Create account
+            </Link>
+          </p>
+        </div>
       </div>
     </>
   );

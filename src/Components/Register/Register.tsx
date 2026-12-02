@@ -5,6 +5,7 @@ import { useAppDispatch } from '../../Store/hooks';
 import { toast } from 'react-toastify';
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
+import AuthHeader from '../../../shared/AuthHeader';
 
 const MyForm = () => {
   const dispatch = useAppDispatch();
@@ -56,101 +57,109 @@ const MyForm = () => {
   return (
     <>
       <div className="w-[80%] mx-auto mt-10 mb-4">
-        {/* button login and register */}
-        <div className="flex justify-between items-center">
-          <p className="font-bold text-2xl">About Us</p>
-          <div className="flex items-center gap-2 sm:gap-4 text-sm text-gray-600 ml-auto">
-            <Link
-              className="text-black-600 text-lg font-semibold transition-transform duration-300 hover:scale-110 hover:text-green-600"
-              to="/login"
-            >
-              Login
-            </Link>
-            <Link
-              className="text-black-600 text-lg font-semibold transition-transform duration-300 hover:scale-110 hover:text-green-600"
-              to="/register"
-            >
-              Register
-            </Link>
-          </div>
-        </div>
-
-        <h2 className="font-bold text-2xl py-5 text-green-500">Register : </h2>
-        <form onSubmit={formik.handleSubmit}>
+        <AuthHeader
+          title="Create an Account"
+          description="Please enter your details to create an account"
+        />
+        <form onSubmit={formik.handleSubmit} className="flex flex-col gap-4 mb-5">
           <div>
-            <label htmlFor="name">Name:</label>
+            <label htmlFor="name" className="font-bold">
+              Name
+            </label>
             <input
-              className="w-full mt-3 mb-2 p-1 border border-black-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 "
+              className="w-full mt-3 mb-2 px-2 bg-gray-200 h-10 rounded-md focus:outline-none
+               focus:ring-2 focus:ring-green-500 "
               id="name"
               name="name"
               type="text"
               onChange={formik.handleChange}
               onBlur={formik.handleBlur}
               value={formik.values.name}
+              placeholder="enter your name"
             />
             {formik.touched.name && formik.errors.name ? (
-              <div className="text-red-600">{formik.errors.name}</div>
+              <div className="text-red-600 text-sm">{formik.errors.name}</div>
             ) : null}
           </div>
 
           <div>
-            <label htmlFor="Email">Email:</label>
+            <label htmlFor="Email" className="font-bold">
+              Email
+            </label>
             <input
-              className="w-full mt-3 mb-2 p-1 border border-black-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 "
+              className="w-full mt-3
+              h-10 mb-2 px-2 bg-gray-200 rounded-md focus:outline-none
+               focus:ring-2 focus:ring-green-500 "
               id="Email"
               name="email"
               type="text"
               onChange={formik.handleChange}
               onBlur={formik.handleBlur}
               value={formik.values.email}
+              placeholder="enter your email"
             />
             {formik.touched.email && formik.errors.email ? (
-              <div className="text-red-600">{formik.errors.email}</div>
+              <div className="text-red-600 text-sm ">{formik.errors.email}</div>
             ) : null}
           </div>
           <div>
-            <label htmlFor="password">Password:</label>
+            <label htmlFor="password" className="font-bold">
+              Password
+            </label>
             <input
-              className="w-full mt-3 mb-2 p-1 border border-black-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 "
+              className="w-full mt-3 mb-2 h-10 px-2 bg-gray-200 rounded-md focus:outline-none 
+              focus:ring-2 focus:ring-green-500 "
               id="password"
               name="password"
               type="password"
               onChange={formik.handleChange}
               onBlur={formik.handleBlur}
               value={formik.values.password}
+              placeholder="enter your password"
             />
             {formik.touched.password && formik.errors.password ? (
-              <div className="text-red-600">{formik.errors.password}</div>
+              <div className="text-red-600 text-sm">{formik.errors.password}</div>
             ) : null}
           </div>
           <div>
-            <label htmlFor="ٌrePassword">rePassword:</label>
+            <label htmlFor="ٌrePassword" className="font-bold">
+              rePassword
+            </label>
             <input
-              className="w-full mt-3 mb-2 p-1 border border-black-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 "
+              className="w-full mt-3 mb-2 px-2 bg-gray-200 h-10 rounded-md 
+              focus:outline-none focus:ring-2 focus:ring-green-500 "
               id="rePassword"
               name="rePassword"
               type="password"
               onChange={formik.handleChange}
               onBlur={formik.handleBlur}
               value={formik.values.rePassword}
+              placeholder="confirm your password"
             />
             {formik.touched.rePassword && formik.errors.rePassword ? (
-              <div className="text-red-600">{formik.errors.rePassword}</div>
+              <div className="text-red-600 text-sm">{formik.errors.rePassword}</div>
             ) : null}
           </div>
           <div>
-            <label htmlFor="phone">Phone:</label>
+            <label htmlFor="phone" className="font-bold">
+              Phone
+            </label>
             <input
-              className="w-full mt-3 mb-2 p-1 border border-black-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 "
+              className="w-full mt-3 mb-2 px-2
+              h-10
+              bg-gray-200
+             rounded-md focus:outline-none
+              focus:ring-2 focus:ring-green-500 "
               id="phone"
               name="phone"
               type="text"
               onChange={formik.handleChange}
               onBlur={formik.handleBlur}
               value={formik.values.phone}
+              placeholder="enter your phone"
             />
             {formik.touched.phone && formik.errors.phone ? (
-              <div className="text-red-600">{formik.errors.phone}</div>
+              <div className="text-red-600 text-sm">{formik.errors.phone}</div>
             ) : null}
           </div>
 
@@ -158,11 +167,20 @@ const MyForm = () => {
 
           <button
             type="submit"
-            className="bg-green-600 mt-6 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded"
+            className="bg-green-600 mt-2 cursor-pointer hover:bg-green-700 text-white font-semibold py-2 px-4 rounded w-32"
           >
             Submit
           </button>
         </form>
+
+        <div>
+          <p>
+            Already have an account?{' '}
+            <Link to="/login" className="text-blue-600 hover:underline">
+              Sign in
+            </Link>
+          </p>
+        </div>
       </div>
     </>
   );

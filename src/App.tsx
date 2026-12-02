@@ -3,7 +3,6 @@ import { createBrowserRouter } from 'react-router-dom';
 import Layout from './Layout/Layout';
 import { RouterProvider } from 'react-router-dom';
 import Login from './pages/loginPage';
-import Register from './Components/Register/Register';
 import { ToastContainer } from 'react-toastify';
 import WholeMainShopPage from './pages/Shop';
 import ProductDetails from './Components/ProductDetails/ProductDetails';
@@ -16,6 +15,7 @@ import ContactUs from './pages/ContactusPage';
 import CartPage from './pages/CartPage';
 import CheckOut from './pages/CheckoutPage';
 import Authdirect from './Components/Authdirect/Authdirect';
+import RegisterPage from './pages/RegisterPage';
 
 function App() {
   const router = createBrowserRouter([
@@ -25,7 +25,7 @@ function App() {
       children: [
         { path: '', element: <Authdirect /> },
         { path: 'login', element: <Login /> },
-        { path: 'register', element: <Register /> },
+        { path: 'register', element: <RegisterPage /> },
         { path: 'About', element: <About /> },
         { path: 'Blog', element: <Blog /> },
         { path: 'Contact', element: <ContactUs /> },
